@@ -20,3 +20,5 @@ Para manter a separação de responsabilidades (*Separation of Concerns*), o pro
 * **`script-ddl.sql`:** Criação da estrutura física (`CREATE TABLE`), restrições de integridade (`PRIMARY KEY`, `FOREIGN KEY`, `UNIQUE`, `CHECK`, `ON DELETE CASCADE`) e evolução do esquema via `ALTER TABLE` (controle de estoque em medicamentos e descontos/parcelas em pagamentos).
 * **`script-dml.sql`:** Povoamento inicial com cenários e histórias clínicas reais de pacientes, seguido de atualizações cadastrais/operacionais (`UPDATE`) e expurgo seguro de registros inválidos (`DELETE`).
 * **`script-dql.sql`:** Consultas investigativas prévias (para validar chaves primárias e integridade referencial antes de alterações/exclusões) e relatórios gerenciais cruzados (`INNER JOIN`, `LEFT JOIN` para identificação de pacientes ociosos e `GROUP BY` com métricas de faturamento e ticket médio).
+
+<img width="503" height="635" alt="image" src="https://github.com/user-attachments/assets/00d00253-9ce9-4f98-b4bf-6ba901750d24" />
